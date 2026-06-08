@@ -1,0 +1,6 @@
+{
+  "name": "Pizza Choice Hisar",
+  "description": "Hisar's Most Loved Pizza. Experience authentic, wood-fired gourmet pizzas at SCO 106, Delhi Road, Hisar, Haryana. Powered by Pizza Chef AI.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
